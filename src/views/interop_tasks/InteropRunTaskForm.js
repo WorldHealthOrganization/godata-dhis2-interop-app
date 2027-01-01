@@ -138,11 +138,7 @@ export const InteropRunTaskForm = () => {
                 },
                 {
                     headers: {
-                        'Access-Control-Allow-Origin': '*',
-                        'Access-Control-Allow-Methods':
-                            'GET,PUT,POST,DELETE,PATCH,OPTIONS',
                         'Content-Type': 'application/json',
-                        crossDomain: true,
                     },
                 }
             )
@@ -157,11 +153,7 @@ export const InteropRunTaskForm = () => {
                         taskObject[2],
                     {
                         headers: {
-                            'Access-Control-Allow-Origin': '*',
-                            'Access-Control-Allow-Methods':
-                                'GET,PUT,POST,DELETE,PATCH,OPTIONS',
                             'Content-Type': 'application/json',
-                            crossDomain: true,
                             Authorization: loginObject.data.id,
                         },
                     }
@@ -208,15 +200,11 @@ export const InteropRunTaskForm = () => {
                     buildUrl(credentials.dhis2.url, endpoints[0]) + filters[0],
                     {
                         headers: {
-                            'Access-Control-Allow-Origin': '*',
                             Authorization: createAuthenticationHeader(
                                 credentials.dhis2.username,
                                 credentials.dhis2.password
                             ),
-                            'Access-Control-Allow-Methods':
-                                'GET,PUT,POST,DELETE,PATCH,OPTIONS',
                             'Content-Type': 'application/json',
-                            crossDomain: true,
                         },
                     }
                 )
@@ -237,15 +225,11 @@ export const InteropRunTaskForm = () => {
                             filters[1],
                         {
                             headers: {
-                                'Access-Control-Allow-Origin': '*',
                                 Authorization: createAuthenticationHeader(
                                     credentials.dhis2.username,
                                     credentials.dhis2.password
                                 ),
-                                'Access-Control-Allow-Methods':
-                                    'GET,PUT,POST,DELETE,PATCH,OPTIONS',
                                 'Content-Type': 'application/json',
-                                crossDomain: true,
                             },
                         }
                     )
@@ -272,15 +256,11 @@ export const InteropRunTaskForm = () => {
                         taskObject[2],
                     {
                         headers: {
-                            'Access-Control-Allow-Origin': '*',
                             Authorization: createAuthenticationHeader(
                                 credentials.dhis2.username,
                                 credentials.dhis2.password
                             ),
-                            'Access-Control-Allow-Methods':
-                                'GET,PUT,POST,DELETE,PATCH,OPTIONS',
                             'Content-Type': 'application/json',
-                            crossDomain: true,
                         },
                     }
                 )

@@ -9,14 +9,11 @@ export const createAuthenticationHeader = (username, password) =>
 
 export const dhis2Headers = (credentials) => new Object({
     headers: {
-        'Access-Control-Allow-Origin': '*',
         Authorization: createAuthenticationHeader(
             credentials.dhis2.username,
             credentials.dhis2.password
         ),
-        'Access-Control-Allow-Methods': 'GET,PUT,POST,DELETE,PATCH,OPTIONS',
         'Content-Type': 'application/json',
-        crossDomain: true,
     },
 })
 
@@ -203,10 +200,7 @@ export const sendPayloadTo = (receiver, payload, credentials) =>
     axios({
         method: 'POST',
         headers: {
-            'Access-Control-Allow-Origin': '*',
-            'Access-Control-Allow-Methods': 'GET,PUT,POST,DELETE,PATCH,OPTIONS',
             'Content-Type': 'application/json',
-            crossDomain: true,
         },
         data: {
             email: credentials.godata.username,
@@ -220,9 +214,7 @@ export const sendPayloadTo = (receiver, payload, credentials) =>
                 url: receiver + '?access_token=' + res.data.id,
                 data: payload,
                 headers: {
-                    'Access-Control-Allow-Origin': '*',
-                    'Access-Control-Allow-Methods':
-                        'GET,PUT,POST,DELETE,PATCH,OPTIONS',
+                    'Content-Type': 'application/json',
                 },
             })
         )
